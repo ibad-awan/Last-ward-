@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug LastWardCpp",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/LastWardCpp/game.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/LastWardCpp",
+            "environment": [
+                {
+                    "name": "PATH",
+                    "value": "C:\\vcpkg\\installed\\x64-windows\\bin;${env:PATH}"
+                }
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Build LastWardCpp"
+        }
+    ]
+}

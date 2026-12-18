@@ -1,0 +1,38 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Build LastWardCpp",
+            "command": "cl.exe",
+            "args": [
+                "/Zi",
+                "/EHsc",
+                "/nologo",
+                "/std:c++17",
+                "/I",
+                "C:/vcpkg/installed/x64-windows/include",
+                "${workspaceFolder}/LastWardCpp/main.cpp",
+                "/Fe:game.exe",
+                "/link",
+                "/LIBPATH:C:/vcpkg/installed/x64-windows/lib",
+                "raylib.lib",
+                "opengl32.lib",
+                "gdi32.lib",
+                "winmm.lib",
+                "user32.lib",
+                "shell32.lib"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/LastWardCpp"
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
